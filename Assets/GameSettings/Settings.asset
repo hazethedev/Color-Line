@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98e32a209800ff641af47c7a62f15ef9, type: 3}
+  m_Name: Settings
+  m_EditorClassIdentifier: 
+  income: 1
+  incomeUpgradePrice: 50
+  wallHealth: 50
+  wallUpgradePrice: 50
+  spawnLevel: 1
+  spawnLevelUpgradePrice: 50
+  benchSlotUnlockPrice: 20
+  incomeBehaviours:
+  - level: 1
+    incomePerPunch: 1
+    upgradePrice: 0
+  - level: 2
+    incomePerPunch: 2
+    upgradePrice: 10
+  - level: 3
+    incomePerPunch: 3
+    upgradePrice: 20
+  - level: 4
+    incomePerPunch: 4
+    upgradePrice: 30
+  - level: 5
+    incomePerPunch: 5
+    upgradePrice: 40
+  spawnBehaviours:
+  - level: 1
+    spawnLevel: 1
+    upgradePrice: 0
+  - level: 2
+    spawnLevel: 2
+    upgradePrice: 10
+  - level: 3
+    spawnLevel: 3
+    upgradePrice: 20
+  - level: 4
+    spawnLevel: 4
+    upgradePrice: 30
+  - level: 5
+    spawnLevel: 5
+    upgradePrice: 40
+  wallBehaviours:
+  - level: 1
+    wallHealth: 50
+    upgradePrice: 0
+  - level: 2
+    wallHealth: 75
+    upgradePrice: 10
+  - level: 3
+    wallHealth: 100
+    upgradePrice: 20
+  - level: 4
+    wallHealth: 125
+    upgradePrice: 30
+  - level: 5
+    wallHealth: 150
+    upgradePrice: 40
+  inGameLevelBehaviours:
+  - level: 1
+    enemyWallHealth: 50
+    laneCount: 5
+  - level: 2
+    enemyWallHealth: 75
+    laneCount: 5
+  - level: 3
+    enemyWallHealth: 100
+    laneCount: 5
+  - level: 4
+    enemyWallHealth: 125
+    laneCount: 5
+  - level: 5
+    enemyWallHealth: 150
+    laneCount: 5
